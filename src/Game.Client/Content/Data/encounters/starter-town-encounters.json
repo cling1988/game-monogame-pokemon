@@ -1,0 +1,27 @@
+{
+  "biomes": [
+    {
+      "key": "starter_grass",
+      "entries": [
+        { "species": "Pidgey", "weight": 50, "minLevel": 2, "maxLevel": 4 },
+        { "species": "Rattata", "weight": 35, "minLevel": 2, "maxLevel": 4 },
+        { "species": "Caterpie", "weight": 15, "minLevel": 3, "maxLevel": 5 }
+      ]
+    },
+    {
+      "key": "default",
+      "entries": [
+        { "species": "Rattata", "weight": 100, "minLevel": 2, "maxLevel": 3 }
+      ]
+    },
+    {
+      "key": "meadow_grass",
+      "entries": [
+        { "species": "Oddish", "weight": 40, "minLevel": 3, "maxLevel": 5 },
+        { "species": "Bellsprout", "weight": 30, "minLevel": 3, "maxLevel": 5 },
+        { "species": "Pidgey", "weight": 20, "minLevel": 2, "maxLevel": 4 },
+        { "species": "Rattata", "weight": 10, "minLevel": 2, "maxLevel": 4 }
+      ]
+    }
+  ]
+}

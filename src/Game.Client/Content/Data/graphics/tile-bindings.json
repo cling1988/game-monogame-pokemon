@@ -1,0 +1,11 @@
+{
+  "texture": "Textures/tiles/overworld_tiles.png",
+  "tileWidth": 16,
+  "tileHeight": 16,
+  "tiles": [
+    { "id": 0, "x": 0, "y": 0, "width": 16, "height": 16 },
+    { "id": 1, "x": 16, "y": 0, "width": 16, "height": 16 },
+    { "id": 2, "x": 32, "y": 0, "width": 16, "height": 16 },
+    { "id": 3, "x": 48, "y": 0, "width": 16, "height": 16 }
+  ]
+}

@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+
+artifacts/
+TestResults/
+
+Content/bin/
+Content/obj/
+
+assets/raw/

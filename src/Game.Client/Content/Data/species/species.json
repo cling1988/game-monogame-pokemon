@@ -1,0 +1,58 @@
+{
+  "species": [
+    {
+      "name": "Bulbasaur",
+      "baseHp": 45,
+      "moves": [
+        { "name": "TACKLE", "type": "NORMAL", "power": 40, "maxPp": 35, "minLevel": 1 },
+        { "name": "VINE WHIP", "type": "GRASS", "power": 45, "maxPp": 25, "minLevel": 5 },
+        { "name": "LEECH SEED", "type": "GRASS", "power": 20, "maxPp": 10, "minLevel": 7 },
+        { "name": "RAZOR LEAF", "type": "GRASS", "power": 55, "maxPp": 25, "minLevel": 10 }
+      ]
+    },
+    {
+      "name": "Pidgey",
+      "baseHp": 40,
+      "moves": [
+        { "name": "TACKLE", "type": "NORMAL", "power": 40, "maxPp": 35, "minLevel": 1 },
+        { "name": "GUST", "type": "FLYING", "power": 40, "maxPp": 35, "minLevel": 3 },
+        { "name": "QUICK ATK", "type": "NORMAL", "power": 40, "maxPp": 30, "minLevel": 7 }
+      ]
+    },
+    {
+      "name": "Rattata",
+      "baseHp": 30,
+      "moves": [
+        { "name": "TACKLE", "type": "NORMAL", "power": 40, "maxPp": 35, "minLevel": 1 },
+        { "name": "QUICK ATK", "type": "NORMAL", "power": 40, "maxPp": 30, "minLevel": 4 },
+        { "name": "BITE", "type": "DARK", "power": 60, "maxPp": 25, "minLevel": 8 }
+      ]
+    },
+    {
+      "name": "Caterpie",
+      "baseHp": 45,
+      "moves": [
+        { "name": "TACKLE", "type": "NORMAL", "power": 35, "maxPp": 35, "minLevel": 1 },
+        { "name": "STRINGSHOT", "type": "BUG", "power": 15, "maxPp": 40, "minLevel": 1 }
+      ]
+    },
+    {
+      "name": "Oddish",
+      "baseHp": 45,
+      "moves": [
+        { "name": "ABSORB", "type": "GRASS", "power": 20, "maxPp": 25, "minLevel": 1 },
+        { "name": "ACID", "type": "POISON", "power": 40, "maxPp": 30, "minLevel": 6 },
+        { "name": "MEGA DRAIN", "type": "GRASS", "power": 40, "maxPp": 15, "minLevel": 10 }
+      ]
+    },
+    {
+      "name": "Bellsprout",
+      "baseHp": 50,
+      "moves": [
+        { "name": "VINE WHIP", "type": "GRASS", "power": 45, "maxPp": 25, "minLevel": 1 },
+        { "name": "GROWTH", "type": "NORMAL", "power": 20, "maxPp": 20, "minLevel": 3 },
+        { "name": "WRAP", "type": "NORMAL", "power": 35, "maxPp": 20, "minLevel": 7 }
+      ]
+    }
+  ]
+}

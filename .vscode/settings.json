@@ -1,0 +1,7 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "dotnet new": true,
+        "dotnet sln": true,
+        "dotnet add": true
+    }
+}
